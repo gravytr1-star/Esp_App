@@ -1,0 +1,31 @@
+name: esp32_water_app
+description: A real ESP32 water monitoring app
+
+publish_to: "none"
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_blue_plus: ^1.31.15
+  fl_chart: ^0.60.0
+  shared_preferences: ^2.2.2
+  speech_to_text: ^6.3.0
+  easy_localization: ^3.0.5
+  http: ^1.2.0
+  geolocator: ^10.1.0
+
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/weather/
